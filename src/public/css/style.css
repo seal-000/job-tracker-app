@@ -325,6 +325,38 @@ body {
     background: var(--color-bg);
 }
 
+.login-form-panel {
+    position: relative;
+    padding-bottom: 5rem;
+}
+
+.login-source-link {
+    position: absolute;
+    right: 1.5rem;
+    bottom: 1.5rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.85rem;
+}
+
+.login-source-link img {
+    width: 1rem;
+    height: 1rem;
+    opacity: 0.7;
+}
+
+.login-demo-credentials {
+    margin-top: 1.5rem;
+    color: #666;
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+.login-demo-credentials strong {
+    color: var(--color-text);
+}
+
 .register-form-wrap {
     width: min(100%, 450px);
     animation: register-arrive 500ms ease both;
@@ -460,6 +492,10 @@ body {
 
     .register-form-panel {
         padding: 3rem 1.5rem;
+    }
+
+    .login-form-panel {
+        padding-bottom: 5rem;
     }
 
     .register-form-heading {
